@@ -6,3 +6,4 @@ As I'm not allowed to share these script (or the django application) I began to 
 
 I have to thank @wildraid for his idea to the index_access statistics.
 
+For a quick start have a look at [[Getting started]]
