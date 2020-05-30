@@ -1,4 +1,5 @@
 - [[Home]]
   - [[Getting started]]
+  - [[Configuration]]
   - [[Statistics Tables]]
   - [[Views]]
