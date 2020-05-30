@@ -1,0 +1,1 @@
+Here you can find details and background to all statistics tables that are created and maintained by the lua scripts
